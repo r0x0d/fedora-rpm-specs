@@ -20421,6 +20421,7 @@
   "rust-sscanf.spec",
   "rust-sscanf_macro.spec",
   "rust-ssh-agent-client-rs.spec",
+  "rust-ssh-agent-lib.spec",
   "rust-ssh-cipher.spec",
   "rust-ssh-derive.spec",
   "rust-ssh-encoding.spec",
